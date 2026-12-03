@@ -1,6 +1,6 @@
 # Dragon Pet (Rust)
 
-A tiny terminal pet game written for Rust beginners. Hatch a dragon, feed it,
+A tiny terminal pet game. Hatch a dragon, feed it,
 play with it, and watch it grow from an egg into an elder dragon. It digs up
 random treasure while playing, and it will run away if you neglect it!
 
