@@ -1,18 +1,6 @@
 use std::io::{self, Write};
 use std::time::{SystemTime, UNIX_EPOCH};
 
-// ---------------------------------------------------------------
-// Dragon Pet: a tiny terminal pet game for Rust beginners.
-//
-// Concepts you'll see here:
-//   struct / impl   - bundling data and behaviour together
-//   enum + match    - modelling "one of several things"
-//   Vec, String     - growing lists and owned text
-//   loops + input   - reading from the keyboard
-//   a simple random number generator (no crates needed!)
-// ---------------------------------------------------------------
-
-/// The stages of a dragon's life.
 enum Stage {
     Egg,
     Hatchling,
@@ -87,7 +75,7 @@ impl Dragon {
         }
     }
 
-    /// ASCII art changes with the stage and the mood!
+    /// ASCII art changes with the stage and the mood
     fn art(&self) -> String {
         let sleepy = self.energy < 25;
         let hungry = self.hunger > 70;
