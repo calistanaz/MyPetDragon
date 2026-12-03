@@ -26,17 +26,3 @@ No external crates are used, so it builds in seconds.
 | h | View the treasure hoard |
 | q | Quit |
 
-## What you can learn from the code (src/main.rs)
-
-- `struct` and `impl`: the `Dragon` holds its stats and has methods like `feed`.
-- `enum` and `match`: `Stage` models the life cycle; `match` picks art and text.
-- `Vec<String>`: the treasure hoard.
-- A hand-written random number generator (`Rng`), so no crates needed.
-- Reading keyboard input with `std::io`.
-
-## Ideas to extend it
-
-- Save and load the dragon to a file.
-- Add a new action, such as "bathe" or "go on an adventure".
-- Add a second pet type by making a `Pet` trait.
-- Give the dragon a random personality that changes its stats.
